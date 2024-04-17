@@ -1,1 +1,1 @@
-Welcome to the hello-chat-system wiki!
+진행하면서 실험한 내용을 간단하게 정리해보려 합니다.
