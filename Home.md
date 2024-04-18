@@ -14,3 +14,10 @@
 - 2024-04-17
   - [난제 1 : fire-and-forgot 방식 이해 어려움](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9004%E2%80%9017-%EA%B8%B0%EB%A1%9D#%EB%82%9C%EC%A0%9C-1--fire-and-forgot-%EB%B0%A9%EC%8B%9D-%EC%9D%B4%ED%95%B4-%EC%96%B4%EB%A0%A4%EC%9B%80)
   - [난제 2 : pub/sub은 어떻게 동작하는가?](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9004%E2%80%9017-%EA%B8%B0%EB%A1%9D#%EB%82%9C%EC%A0%9C-2--pubsub%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%8A%94%EA%B0%80)
+
+### 두 번째 이터레이션
+
+요구사항 : 시스템 성능을 측정하고 메서드 분기마다 실행 시간을 측정해 스케일링 방식을 고려한다.
+
+
+
