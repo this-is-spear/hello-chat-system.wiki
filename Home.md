@@ -4,3 +4,13 @@
 - 난제
 
 개발 + 학습 속도를 늦추지 않기 위해 난제를 모은다. 그리고 일부 기능이 완성될 때마다 해결한다.
+
+### 첫 번째 이터레이션
+
+요구사항 : 사용자는 들어가고 싶은 채널을 구독해 메시지를 받고 전달하고 싶은 채널에 메시지를 전달한다.
+
+- 2024-04-16
+  - [난제 : 통신 방법 간의 차이 이해 어려움](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9004%E2%80%9016-%EA%B8%B0%EB%A1%9D#%EB%82%9C%EC%A0%9C--%ED%86%B5%EC%8B%A0-%EB%B0%A9%EB%B2%95-%EA%B0%84%EC%9D%98-%EC%B0%A8%EC%9D%B4-%EC%9D%B4%ED%95%B4-%EC%96%B4%EB%A0%A4%EC%9B%80)
+- 2024-04-17
+  - [난제 1 : fire-and-forgot 방식 이해 어려움](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9004%E2%80%9017-%EA%B8%B0%EB%A1%9D#%EB%82%9C%EC%A0%9C-1--fire-and-forgot-%EB%B0%A9%EC%8B%9D-%EC%9D%B4%ED%95%B4-%EC%96%B4%EB%A0%A4%EC%9B%80)
+  - [난제 2 : pub/sub은 어떻게 동작하는가?](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9004%E2%80%9017-%EA%B8%B0%EB%A1%9D#%EB%82%9C%EC%A0%9C-2--pubsub%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%8F%99%EC%9E%91%ED%95%98%EB%8A%94%EA%B0%80)
