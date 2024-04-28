@@ -36,6 +36,12 @@
 
 ### 요구사항
 시스템 성능을 측정하고 메서드 분기마다 실행 시간을 측정해 스케일링 방식을 고려한다.
+덤으로 페이로드 양 변화도 확인해보자.
+
+### 난제 모음집
+
+- [2024‐04‐28 기록](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9004%E2%80%9028-%EA%B8%B0%EB%A1%9D)
+  - [난제 : prometheus-rsocket-spring 일부 데이터 수집 불가](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9004%E2%80%9028-%EA%B8%B0%EB%A1%9D#%EB%82%9C%EC%A0%9C--prometheus-rsocket-spring-%EC%9D%BC%EB%B6%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91-%EB%B6%88%EA%B0%80)
 
 ## 세 번째 이터레이션
 
