@@ -41,7 +41,7 @@
 ### 난제 모음집
 
 - [2024‐04‐28 기록](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9004%E2%80%9028-%EA%B8%B0%EB%A1%9D)
-  - [난제 : prometheus-rsocket-spring 일부 데이터 수집 불가](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9004%E2%80%9028-%EA%B8%B0%EB%A1%9D#%EB%82%9C%EC%A0%9C--prometheus-rsocket-spring-%EC%9D%BC%EB%B6%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91-%EB%B6%88%EA%B0%80)
+  - ~~[난제 : prometheus-rsocket-spring 일부 데이터 수집 불가](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9004%E2%80%9028-%EA%B8%B0%EB%A1%9D#%EB%82%9C%EC%A0%9C--prometheus-rsocket-spring-%EC%9D%BC%EB%B6%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91-%EB%B6%88%EA%B0%80)~~
 
 ### 해결 모음집
 
