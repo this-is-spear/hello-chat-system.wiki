@@ -46,7 +46,7 @@
 ### 해결 모음집
 
 - [2024‐05‐04 기록](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9005%E2%80%9004-%EA%B8%B0%EB%A1%9D)
-  - [난제 해결 : prometheus-rsocket-spring 일부 데이터 수집 안되는 이유](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9005%E2%80%9005-%EA%B8%B0%EB%A1%9D#%EB%82%9C%EC%A0%9C-%ED%95%B4%EA%B2%B0--prometheus-rsocket-spring-%EC%9D%BC%EB%B6%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91-%EC%95%88%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
+  - [난제 해결 : prometheus-rsocket-spring 일부 데이터 수집 안되는 이유](https://github.com/this-is-spear/hello-chat-system/wiki/2024%E2%80%9005%E2%80%9004-%EA%B8%B0%EB%A1%9D#%EB%82%9C%EC%A0%9C-%ED%95%B4%EA%B2%B0--prometheus-rsocket-spring-%EC%9D%BC%EB%B6%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91-%EC%95%88%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0)
 
 
 ## 세 번째 이터레이션
